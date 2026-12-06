@@ -1102,6 +1102,12 @@
       "value": 1908,
       "label": "Platinum I 8 LP",
       "g": 285
+    },
+    {
+      "t": 1796540499126,
+      "value": 1887,
+      "label": "Platinum II 87 LP",
+      "g": 286
     }
   ],
   "ToxVjzrmk2jV_GDehmSC0nu8uCCuMqROwsKTHz74i5BsSpAe3yYxUfRNd6xRZ6WqdtFiM5QJP-r8rQ": [
@@ -3873,6 +3879,12 @@
       "value": 1626,
       "label": "Platinum IV 26 LP",
       "g": 132
+    },
+    {
+      "t": 1796540499126,
+      "value": 1645,
+      "label": "Platinum IV 45 LP",
+      "g": 133
     }
   ],
   "o0WdHi0_-B6f3XGQffY8d7XReGCwmT0q-kpnOlJjD5J_WoCacKC2EH_UiBFPJjiJXustTfbnIPusKQ": [
@@ -4793,6 +4805,12 @@
       "value": 2137,
       "label": "Emerald III 37 LP",
       "g": 123
+    },
+    {
+      "t": 1796540499126,
+      "value": 2157,
+      "label": "Emerald III 57 LP",
+      "g": 124
     }
   ],
   "D5R2pMMvX46TgVd72OCokbTeltRmpCwNSw39XfzTtr-JqaqHknHFSNdfGv4YDRo5PSZy85csuqiuXg": [
@@ -6529,6 +6547,12 @@
       "value": 2850,
       "label": "Master 50 LP",
       "g": 262
+    },
+    {
+      "t": 1796540499126,
+      "value": 2852,
+      "label": "Master 52 LP",
+      "g": 264
     }
   ],
   "flex:IM-_6s5ry6dIGhtqbtuCoeoGchb8An_cnNpQ6OFrTtQc9MFoAgHYUNKAjJetwvt6jcW51ryVNua2fg": [
