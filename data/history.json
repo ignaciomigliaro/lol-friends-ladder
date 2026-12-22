@@ -1312,6 +1312,12 @@
       "value": 2019,
       "label": "Emerald IV 19 LP",
       "g": 318
+    },
+    {
+      "t": 1797925844529,
+      "value": 2019,
+      "label": "Emerald IV 19 LP",
+      "g": 318
     }
   ],
   "ToxVjzrmk2jV_GDehmSC0nu8uCCuMqROwsKTHz74i5BsSpAe3yYxUfRNd6xRZ6WqdtFiM5QJP-r8rQ": [
@@ -2493,6 +2499,12 @@
     },
     {
       "t": 1797902077934,
+      "value": 2481,
+      "label": "Diamond IV 81 LP",
+      "g": 242
+    },
+    {
+      "t": 1797925844529,
       "value": 2481,
       "label": "Diamond IV 81 LP",
       "g": 242
@@ -3743,6 +3755,12 @@
       "value": 2227,
       "label": "Emerald II 27 LP",
       "g": 663
+    },
+    {
+      "t": 1797925844529,
+      "value": 2227,
+      "label": "Emerald II 27 LP",
+      "g": 663
     }
   ],
   "YVKlQrZq066j4x-SKaNL52mTgNu_XyziI9CpEraoqX8aK1IJVpVS0r8LU2Ci_VxZ8WuR_eZ9KPf30Q": [
@@ -4728,6 +4746,12 @@
     },
     {
       "t": 1797902077934,
+      "value": 1741,
+      "label": "Platinum III 41 LP",
+      "g": 152
+    },
+    {
+      "t": 1797925844529,
       "value": 1741,
       "label": "Platinum III 41 LP",
       "g": 152
@@ -5867,6 +5891,12 @@
       "value": 2115,
       "label": "Emerald III 15 LP",
       "g": 127
+    },
+    {
+      "t": 1797925844529,
+      "value": 2115,
+      "label": "Emerald III 15 LP",
+      "g": 127
     }
   ],
   "D5R2pMMvX46TgVd72OCokbTeltRmpCwNSw39XfzTtr-JqaqHknHFSNdfGv4YDRo5PSZy85csuqiuXg": [
@@ -6837,6 +6867,12 @@
       "value": 663,
       "label": "Bronze II 63 LP",
       "g": 45
+    },
+    {
+      "t": 1797925844529,
+      "value": 663,
+      "label": "Bronze II 63 LP",
+      "g": 45
     }
   ],
   "flex:0mYmlyl77kdcCNMtIV0qHM2Qq2X5zo8TcPOpKNEZn0Z8y2Orwn6Lsq1b0d0D6EAoQ1sSPfxv83X3uw": [
@@ -7559,6 +7595,12 @@
       "value": 2400,
       "label": "Diamond IV 0 LP",
       "g": 181
+    },
+    {
+      "t": 1797925844529,
+      "value": 2400,
+      "label": "Diamond IV 0 LP",
+      "g": 181
     }
   ],
   "flex:ToxVjzrmk2jV_GDehmSC0nu8uCCuMqROwsKTHz74i5BsSpAe3yYxUfRNd6xRZ6WqdtFiM5QJP-r8rQ": [
@@ -8239,6 +8281,12 @@
       "value": 2628,
       "label": "Diamond II 28 LP",
       "g": 284
+    },
+    {
+      "t": 1797925844529,
+      "value": 2628,
+      "label": "Diamond II 28 LP",
+      "g": 284
     }
   ],
   "flex:IM-_6s5ry6dIGhtqbtuCoeoGchb8An_cnNpQ6OFrTtQc9MFoAgHYUNKAjJetwvt6jcW51ryVNua2fg": [
@@ -8904,6 +8952,12 @@
     },
     {
       "t": 1797902077934,
+      "value": 2249,
+      "label": "Emerald II 49 LP",
+      "g": 252
+    },
+    {
+      "t": 1797925844529,
       "value": 2249,
       "label": "Emerald II 49 LP",
       "g": 252
@@ -9623,6 +9677,12 @@
       "value": 2152,
       "label": "Emerald III 52 LP",
       "g": 230
+    },
+    {
+      "t": 1797925844529,
+      "value": 2152,
+      "label": "Emerald III 52 LP",
+      "g": 230
     }
   ],
   "flex:o0WdHi0_-B6f3XGQffY8d7XReGCwmT0q-kpnOlJjD5J_WoCacKC2EH_UiBFPJjiJXustTfbnIPusKQ": [
@@ -10309,6 +10369,12 @@
       "value": 1628,
       "label": "Platinum IV 28 LP",
       "g": 134
+    },
+    {
+      "t": 1797925844529,
+      "value": 1627,
+      "label": "Platinum IV 27 LP",
+      "g": 139
     }
   ],
   "flex:D5R2pMMvX46TgVd72OCokbTeltRmpCwNSw39XfzTtr-JqaqHknHFSNdfGv4YDRo5PSZy85csuqiuXg": [
@@ -10431,6 +10497,12 @@
       "value": 515,
       "label": "Bronze III 15 LP",
       "g": 7
+    },
+    {
+      "t": 1797925844529,
+      "value": 495,
+      "label": "Bronze IV 95 LP",
+      "g": 10
     }
   ]
 }
