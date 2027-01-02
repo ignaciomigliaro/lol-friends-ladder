@@ -12367,6 +12367,12 @@
       "value": 1472,
       "label": "Gold II 72 LP",
       "g": 155
+    },
+    {
+      "t": 1798853331192,
+      "value": 1520,
+      "label": "Gold I 20 LP",
+      "g": 160
     }
   ],
   "flex:D5R2pMMvX46TgVd72OCokbTeltRmpCwNSw39XfzTtr-JqaqHknHFSNdfGv4YDRo5PSZy85csuqiuXg": [
@@ -12675,6 +12681,12 @@
       "value": 496,
       "label": "Bronze IV 96 LP",
       "g": 16
+    },
+    {
+      "t": 1798853331192,
+      "value": 586,
+      "label": "Bronze III 86 LP",
+      "g": 21
     }
   ]
 }
